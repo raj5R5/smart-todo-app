@@ -40,8 +40,8 @@ smart-todo-app/
 1. Download or clone repo
 2. Open `index.html`
 
-## 📸 Screenshots
- Inside the assets folder
+## 🌐 Live Demo
+https://raj5r5.github.io/smart-todo-app/
 ## 🙋‍♂️ Author
 
 Raj
