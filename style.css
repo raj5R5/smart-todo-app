@@ -1,0 +1,120 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    
+}
+.container{
+    border: 2px solid #D9A299;
+    background-color:#FFF2EB;
+    min-height:30rem;
+    max-height:35rem;
+    width: 20rem;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.inp{
+    height: 2rem;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-around;
+    
+}
+.inp input{
+    height: 2rem;
+    width: 70%;
+    padding-left:1rem;
+    border-radius: 0.2rem;
+    border: 2px solid #D9A299;
+    color: #f47c7c;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+.inp button{
+    width: 25%;
+    height: 2rem;
+    border-radius: 0.2rem;
+    border: 2px solid #D9A299;
+    background-color: #FFA4A4;
+    color: #e53c3c;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: 0.3s;
+}
+.inp button:hover{
+    cursor: pointer;
+    color: white;
+    border: 2px solid #e53c3c;
+    transform: scale(1.04,1.04);
+    background-color: #f47c7c;
+}
+.info{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: #e53c3c;
+    padding: 0 0.8rem;
+}
+.task-box{
+    
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+    flex: 1;
+}
+.task{
+    border: 2px solid #D9A299;
+    border-radius: 0.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink:0;
+    height: 2rem;
+    width: 95%;
+    padding: 0 1rem;
+    box-shadow: 5px 2px 10px rgba(0,0,0,0.1);
+    transition: 0.1s;
+}
+.task:hover{
+    transform: scale(1.015,1.015);
+}
+.task p{
+    color: #e53c3c;
+}
+.buttons{
+    color: #ea8181;
+    display: flex;
+    gap: 3rem;
+}
+.buttons i{
+ cursor:pointer;
+ transform: scale(1.1,1.1);
+}
+
+.buttons input{
+ cursor:pointer;
+ transform: scale(1.1,1.1);
+}
+
+.completed{
+    border: 3px solid rgb(62, 231, 62);
+    
+}
+.completed p{
+   text-decoration: line-through;
+   opacity: 0.5;
+}
